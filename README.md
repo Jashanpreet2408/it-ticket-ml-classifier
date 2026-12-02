@@ -17,7 +17,7 @@ Modular Python NLP & Machine Learning prototype accompanying my BCA Major Projec
 
 ## Reproducible Evaluation
 
-To keep the repository self-contained without exposing proprietary enterprise tickets, `classifier.py` ships with a balanced 50-ticket synthetic dataset (10 samples across 5 IT support categories) evaluated with 5-fold stratified cross-validation in CI:
+To keep the repository self-contained without exposing proprietary enterprise tickets, `classifier.py` ships with a balanced 100-ticket synthetic dataset (20 samples across 5 IT support categories) evaluated with 5-fold stratified cross-validation in CI:
 
 ~~~bash
 python classifier.py --evaluate
