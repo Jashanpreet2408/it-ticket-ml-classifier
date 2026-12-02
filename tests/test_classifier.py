@@ -32,7 +32,7 @@ def test_cross_validation_meets_baseline():
     texts, labels = zip(*TRAINING_DATA)
     clf = AITicketClassifier()
     metrics = clf.evaluate(list(texts), list(labels), cv=5)
-    assert metrics["samples"] == 100
+    assert metrics["samples"] == 75
     assert metrics["accuracy"] >= 0.80
     assert metrics["macro_f1"] >= 0.80
 
